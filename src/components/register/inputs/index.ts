@@ -1,0 +1,6 @@
+export * from "./DteOfBirthInput"
+export * from "./EmailInput"
+export * from "./NameInput"
+export * from "./PassWordInput"
+export * from "./PhoneNumberInput"
+export * from "./ProfileImageInput"
